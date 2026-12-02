@@ -1,0 +1,5 @@
+numpy>=1.26.0
+pillow>=10.0.0
+# Optional for automatic word-level dialogue alignment (audio/word_timestamps.json):
+# faster-whisper>=1.0.0
+# openai-whisper>=20231117

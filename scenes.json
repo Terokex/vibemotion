@@ -1,0 +1,496 @@
+{
+  "totalDurationSec": 38.0,
+  "introEndSec": 4.0,
+  "outroStartSec": 34.0,
+  "inversionStartSec": 28.0,
+  "inversionHoldEndSec": 29.55,
+  "inversionEndSec": 30.15,
+  "warmPinkStartSec": 20.2,
+  "warmPinkEndSec": 24.2,
+  "audioDriven": false,
+  "scenes": [
+    {
+      "id": "scene-1",
+      "index": 1,
+      "start": 4.2,
+      "end": 7.2,
+      "animation": "blurInRise",
+      "scaleDrift": true,
+      "exitDuration": 0.7,
+      "backgroundState": "white",
+      "lines": [
+        {
+          "fontSize": 78,
+          "fontWeight": 300,
+          "delaySec": 0.0,
+          "words": [
+            {
+              "text": "Love",
+              "accent": "grad-raspberry-pink",
+              "fontWeight": 600,
+              "fontSize": 108
+            },
+            {
+              "text": "isn't",
+              "fontWeight": 300,
+              "fontSize": 78
+            }
+          ]
+        },
+        {
+          "fontSize": 104,
+          "fontWeight": 400,
+          "delaySec": 0.3,
+          "words": [
+            {
+              "text": "something",
+              "fontWeight": 400
+            },
+            {
+              "text": "we",
+              "fontWeight": 300,
+              "opacity": 0.72
+            },
+            {
+              "text": "invented.",
+              "fontWeight": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "index": 2,
+      "start": 7.2,
+      "end": 10.2,
+      "animation": "perLetterStagger",
+      "scaleDrift": true,
+      "exitDuration": 0.7,
+      "backgroundState": "white",
+      "lines": [
+        {
+          "fontSize": 58,
+          "fontWeight": 300,
+          "opacity": 0.6,
+          "delaySec": 0.0,
+          "words": [
+            {
+              "text": "It's...",
+              "fontWeight": 300,
+              "opacity": 0.6
+            }
+          ]
+        },
+        {
+          "fontSize": 96,
+          "fontWeight": 400,
+          "delaySec": 0.8,
+          "words": [
+            {
+              "text": "observable,",
+              "fontWeight": 400
+            }
+          ]
+        },
+        {
+          "fontSize": 168,
+          "fontWeight": 600,
+          "delaySec": 1.45,
+          "words": [
+            {
+              "text": "powerful.",
+              "accent": "navy",
+              "fontWeight": 600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "index": 3,
+      "start": 10.2,
+      "end": 13.5,
+      "animation": "maskReveal",
+      "scaleDrift": true,
+      "exitDuration": 0.7,
+      "backgroundState": "white",
+      "lines": [
+        {
+          "fontSize": 74,
+          "fontWeight": 300,
+          "delaySec": 0.0,
+          "words": [
+            {
+              "text": "It",
+              "fontWeight": 300,
+              "opacity": 0.65
+            },
+            {
+              "text": "has",
+              "fontWeight": 300,
+              "opacity": 0.8
+            },
+            {
+              "text": "to",
+              "fontWeight": 300,
+              "opacity": 0.65
+            }
+          ]
+        },
+        {
+          "fontSize": 132,
+          "fontWeight": 600,
+          "delaySec": 0.12,
+          "words": [
+            {
+              "text": "mean",
+              "accent": "grad-navy-raspberry",
+              "fontWeight": 600
+            },
+            {
+              "text": "something.",
+              "fontWeight": 400,
+              "fontSwap": {
+                "startOffsetSec": 0.5,
+                "durationSec": 2.0,
+                "intervalsSec": [
+                  0.1,
+                  0.1,
+                  0.12,
+                  0.14,
+                  0.16,
+                  0.18,
+                  0.2,
+                  0.26,
+                  0.34,
+                  0.4
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "index": 4,
+      "start": 13.5,
+      "end": 16.0,
+      "animation": "trackingExpand",
+      "scaleDrift": true,
+      "exitDuration": 0.7,
+      "backgroundState": "white",
+      "lines": [
+        {
+          "fontSize": 104,
+          "fontWeight": 400,
+          "delaySec": 0.0,
+          "words": [
+            {
+              "text": "Love",
+              "accent": "raspberry",
+              "fontWeight": 600,
+              "fontSize": 126
+            },
+            {
+              "text": "has",
+              "fontWeight": 300,
+              "opacity": 0.72
+            },
+            {
+              "text": "meaning,",
+              "fontWeight": 400
+            }
+          ]
+        },
+        {
+          "fontSize": 54,
+          "fontWeight": 300,
+          "opacity": 0.6,
+          "delaySec": 0.6,
+          "words": [
+            {
+              "text": "yes.",
+              "fontWeight": 300,
+              "opacity": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-5",
+      "index": 5,
+      "start": 15.8,
+      "end": 20.2,
+      "animation": "wordCascade",
+      "scaleDrift": true,
+      "exitDuration": 0.7,
+      "orderedLineExit": true,
+      "clinicalFadeTo": 0.78,
+      "backgroundState": "white",
+      "lines": [
+        {
+          "fontSize": 96,
+          "fontWeight": 400,
+          "opacity": 1.0,
+          "delaySec": 0.0,
+          "words": [
+            {
+              "text": "Social",
+              "fontWeight": 400
+            },
+            {
+              "text": "utility,",
+              "fontWeight": 400
+            }
+          ]
+        },
+        {
+          "fontSize": 82,
+          "fontWeight": 300,
+          "opacity": 0.88,
+          "delaySec": 0.75,
+          "words": [
+            {
+              "text": "social",
+              "fontWeight": 300
+            },
+            {
+              "text": "bonding,",
+              "fontWeight": 300
+            }
+          ]
+        },
+        {
+          "fontSize": 70,
+          "fontWeight": 300,
+          "opacity": 0.76,
+          "delaySec": 1.5,
+          "words": [
+            {
+              "text": "child-rearing...",
+              "fontWeight": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-6",
+      "index": 6,
+      "start": 20.2,
+      "end": 24.2,
+      "animation": "trackingExpand",
+      "scaleDrift": true,
+      "exitDuration": 0.7,
+      "backgroundState": "warmPink",
+      "lines": [
+        {
+          "fontSize": 102,
+          "fontWeight": 400,
+          "delaySec": 0.0,
+          "words": [
+            {
+              "text": "We",
+              "fontWeight": 300,
+              "opacity": 0.75
+            },
+            {
+              "text": "love",
+              "accent": "pink",
+              "fontWeight": 600,
+              "fontSize": 124
+            },
+            {
+              "text": "people",
+              "fontWeight": 400
+            }
+          ]
+        },
+        {
+          "fontSize": 108,
+          "fontWeight": 400,
+          "delaySec": 0.55,
+          "words": [
+            {
+              "text": "who",
+              "fontWeight": 300,
+              "opacity": 0.7
+            },
+            {
+              "text": "have",
+              "accent": "navy",
+              "fontWeight": 600,
+              "ghostFade": {
+                "targetOpacity": 0.4,
+                "startOffsetSec": 1.4,
+                "durationSec": 1.6
+              }
+            },
+            {
+              "text": "died.",
+              "accent": "navy",
+              "fontWeight": 600,
+              "ghostFade": {
+                "targetOpacity": 0.4,
+                "startOffsetSec": 1.4,
+                "durationSec": 1.6
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-7",
+      "index": 7,
+      "start": 25.2,
+      "end": 28.0,
+      "animation": "maskReveal",
+      "scaleDrift": true,
+      "exitDuration": 0.5,
+      "backgroundState": "white",
+      "lines": [
+        {
+          "fontSize": 82,
+          "fontWeight": 400,
+          "delaySec": 0.0,
+          "words": [
+            {
+              "text": "Where's",
+              "fontWeight": 400
+            },
+            {
+              "text": "the",
+              "fontWeight": 300,
+              "opacity": 0.65
+            },
+            {
+              "text": "social",
+              "fontWeight": 400
+            },
+            {
+              "text": "utility",
+              "fontWeight": 400
+            }
+          ]
+        },
+        {
+          "fontSize": 112,
+          "fontWeight": 600,
+          "delaySec": 0.95,
+          "driftUpPx": 26,
+          "words": [
+            {
+              "text": "in",
+              "fontWeight": 300,
+              "opacity": 0.72
+            },
+            {
+              "text": "that?",
+              "fontWeight": 600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-8",
+      "index": 8,
+      "start": 28.42,
+      "end": 29.55,
+      "animation": "noneBurst",
+      "scaleDrift": false,
+      "exitDuration": 0.25,
+      "backgroundState": "blackInvert",
+      "lines": [
+        {
+          "fontSize": 220,
+          "fontWeight": 600,
+          "delaySec": 0.0,
+          "words": [
+            {
+              "text": "None.",
+              "accent": "white",
+              "fontWeight": 600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-9",
+      "index": 9,
+      "start": 30.2,
+      "end": 33.9,
+      "animation": "trackingExpand",
+      "scaleDrift": true,
+      "exitDuration": 0.7,
+      "backgroundState": "white",
+      "lines": [
+        {
+          "fontSize": 80,
+          "fontWeight": 400,
+          "delaySec": 0.0,
+          "words": [
+            {
+              "text": "Maybe",
+              "fontWeight": 300,
+              "opacity": 0.78
+            },
+            {
+              "text": "it",
+              "fontWeight": 300,
+              "opacity": 0.65
+            },
+            {
+              "text": "means",
+              "fontWeight": 400
+            },
+            {
+              "text": "something",
+              "fontWeight": 400
+            },
+            {
+              "text": "more,",
+              "accent": "raspberry",
+              "fontWeight": 600,
+              "fontSize": 96
+            }
+          ]
+        },
+        {
+          "fontSize": 92,
+          "fontWeight": 400,
+          "delaySec": 0.95,
+          "words": [
+            {
+              "text": "something",
+              "fontWeight": 400,
+              "delaySec": 0.95
+            },
+            {
+              "text": "we",
+              "fontWeight": 300,
+              "opacity": 0.7,
+              "delaySec": 1.25
+            },
+            {
+              "text": "can't",
+              "fontWeight": 400,
+              "delaySec": 1.55,
+              "unresolvedBlurPx": 4.5,
+              "animatedEllipsis": {
+                "startOffsetSec": 1.95,
+                "dotDelaySec": 0.24
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

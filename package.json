@@ -1,0 +1,23 @@
+{
+  "name": "remotion-pacer",
+  "version": "1.0.0",
+  "description": "High-energy kinetic typography Remotion project",
+  "main": "src/index.ts",
+  "scripts": {
+    "studio": "remotion studio",
+    "render:test": "remotion render src/index.ts PacerKinetic out/test.mp4 --frames=0-180 --width=1920 --height=1080 --fps=60 --codec=h264 --video-bitrate=18M --audio-bitrate=320k",
+    "render:final": "remotion render src/index.ts PacerKinetic out/final.mp4 --width=1920 --height=1080 --fps=60 --codec=h264 --video-bitrate=18M --audio-bitrate=320k",
+    "love:preview": "python3 scripts/render.py --preview",
+    "love:full": "python3 scripts/render.py --full",
+    "love:sheet": "python3 scripts/render.py --contact-sheet"
+  },
+  "dependencies": {
+    "remotion": "^4.0.548",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/google-fonts": "^4.0.548",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "typescript": "^6.0.3",
+    "@types/react": "^19.2.15"
+  }
+}

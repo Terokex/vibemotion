@@ -1,0 +1,44 @@
+# Render outputs & build artifacts
+out/
+output/
+build/
+dist/
+.remotion/
+
+# Node.js dependencies & logs (reinstall with: npm install)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# Downloaded fonts (re-fetch with: python3 scripts/download_fonts.py)
+public/fonts/*.ttf
+public/fonts/*.otf
+public/fonts/*.woff
+public/fonts/*.woff2
+
+# Local audio media clips
+audio/*.wav
+audio/*.mp3
+audio/*.m4a
+audio/*.flac
+
+# Python caches & virtual environments (reinstall with: pip install -r requirements.txt)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Installed agent skills (tracked via skills-lock.json)
+.agents/
+
+# Environment & OS files
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+*.log
